@@ -24,7 +24,7 @@ The executive summary of the work is presented as follows:
 
 ### Disclaimer
 
-The authors declare that they have no competing interests. This Web page does not reproduce, re-transmit, disseminate, sell, distribute, publish, broadcast, circulate or commercially exploit the Third Party Content. Product derived from Third Party Content have been produced within this work and published in the format of numerical and graphical results in this report for didactic and research purpose only. The use of Third Party Content is limited to the one allowed by its respective provider or its licensor and is protected by applicable copyright law. 
+_The authors declare that they have no competing interests. This Web page does not reproduce, re-transmit, disseminate, sell, distribute, publish, broadcast, circulate or commercially exploit the Third Party Content. Product derived from Third Party Content is published in the format of numerical and graphical results for didactic and research purpose only. The use of Third Party Content is limited to the one allowed by its respective provider or its licensor and is protected by applicable copyright law. Through this website you are able to link to other websites, the authors have no control over the nature, content and availability of those sites. The inclusion of any links does not necessarily imply a recommendation or endorse the views expressed within them._
 
 
 
