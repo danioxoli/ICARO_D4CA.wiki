@@ -12,6 +12,8 @@ The ICARO [working team] is composed by researchers, students and professors ope
 
 -[Case study: Milan (Italy)]
 
+-[Data Collection and Preprocessing]
+
 [D4CA]: <https://twitter.com/search?q=%23D4CA&src=typd>
 [DATA FOR CLIMATE ACTION CHALLENGE]: <http://www.dataforclimateaction.org>
 [UN GLOBAL PULSE]: <http://www.unglobalpulse.org>
