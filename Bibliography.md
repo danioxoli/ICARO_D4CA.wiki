@@ -3,3 +3,5 @@
 [2] Oke, T. R. (1973). City size and the urban heat island. Atmospheric Environment (1967), 7(8), 769-779.
 
 [3] Arnfield, A. J. (2003). Two decades of urban climate research: a review of turbulence, exchanges of energy and water, and the urban heat island. International journal of climatology, 23(1), 1-26.
+
+[4] Faghmous, J. H., & Kumar, V. (2014). A big data guide to understanding climate change: The case for theory-guided data science. Big data, 2(3), 155-163.
