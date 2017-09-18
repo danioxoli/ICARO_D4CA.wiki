@@ -8,11 +8,11 @@ The **ICARO** project (_Traff**I**c and urbanization effe**C**ts on temper**A**t
 
 The ICARO [working team] is composed by researchers, students and professors operating in the field of [Geomatics], [Remote Sensing] and [GIS] at [Politencnico di Milano]. 
 
-- 
-- iii
+-[Project Purpose]
+-[Case study: Milan (Italy)]
 
 [D4CA]: <https://twitter.com/search?q=%23D4CA&src=typd>
 [DATA FOR CLIMATE ACTION CHALLENGE]: <http://www.dataforclimateaction.org>
 [UN GLOBAL PULSE]: <http://www.unglobalpulse.org>
 [Project Purpose]:<https://github.com/danioxoli/ICARO_D4CA/wiki/1.-Project-Purpose/_edit>
-[Case study: Milan (Italy)]:<https://github.com/danioxoli/ICARO_D4CA/wiki/1.-Project-Purpose>
+[Case study: Milan (Italy)]:<https://github.com/danioxoli/ICARO_D4CA/wiki/2.-Case-study:-Milan-(Italy)>
