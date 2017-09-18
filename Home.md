@@ -6,7 +6,7 @@
 
 The **ICARO** project (_Traff_**I**_c and urbanization effe_**C**_ts on temper_**A**_ture in the u_**R**_ban envir_**O**_nment_)  has started on June 2017 as input of the [D4CA] - [DATA FOR CLIMATE ACTION CHALLENGE]. D4CA challenge is promoted by the [UN GLOBAL PULSE] with the aim of _connecting researchers around the world with data and tools from leading companies to enable data-driven climate solutions_.
 
-The ICARO [project team] is composed by researchers, students and professors operating in the field of Geomatics, Remote Sensing and GIS at Politencnico di Milano. 
+The ICARO [project team] is composed by researchers, students and professors operating in the field of Geomatics, Remote Sensing and Geographic Information Systems at [Politecnico di Milano]. 
 
 The executive summary of the work is presented as follows:
 
@@ -35,6 +35,7 @@ _The authors declare that they have no competing interests. This Web page does n
 [DATA FOR CLIMATE ACTION CHALLENGE]: <http://www.dataforclimateaction.org>
 [UN GLOBAL PULSE]: <http://www.unglobalpulse.org>
 [project team]:<https://github.com/danioxoli/ICARO_D4CA/wiki/Project-Team>
+[Politecnico di Milano]:<https://www.polimi.it/en/home/>
 [Project Objectives]:<https://github.com/danioxoli/ICARO_D4CA/wiki/1.-Project-Objectives>
 [Case study: Milan (Italy)]:<https://github.com/danioxoli/ICARO_D4CA/wiki/2.-Case-study:-Milan-(Italy)>
 [Data Collection and Preprocessing]:<https://github.com/danioxoli/ICARO_D4CA/wiki/3.-Data-Collection-and-Preprocessing>
