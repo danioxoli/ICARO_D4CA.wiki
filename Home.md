@@ -18,13 +18,15 @@ The ICARO [working team] is composed by researchers, students and professors ope
 
 -[Conclusions and Further Work]
 
+-[Acknowledgments]
+
 
 [D4CA]: <https://twitter.com/search?q=%23D4CA&src=typd>
 [DATA FOR CLIMATE ACTION CHALLENGE]: <http://www.dataforclimateaction.org>
 [UN GLOBAL PULSE]: <http://www.unglobalpulse.org>
-
 [About the Project]:<https://github.com/danioxoli/ICARO_D4CA/wiki/1.-About-the-Project>
 [Case study: Milan (Italy)]:<https://github.com/danioxoli/ICARO_D4CA/wiki/2.-Case-study:-Milan-(Italy)>
 [Data Collection and Preprocessing]:<https://github.com/danioxoli/ICARO_D4CA/wiki/3.-Data-Collection-and-Preprocessing>
 [Data Analysis and Preliminary Results]:<https://github.com/danioxoli/ICARO_D4CA/wiki/4.-Data-Analysis-and-Preliminary-Results>
 [Conclusions and Further Work]:<https://github.com/danioxoli/ICARO_D4CA/wiki/5.-Conclusions-and-Further-Work>
+[Conclusions and Further Work]:<https://github.com/danioxoli/ICARO_D4CA/wiki/Acknowledgments>
