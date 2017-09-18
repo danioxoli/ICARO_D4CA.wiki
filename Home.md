@@ -29,4 +29,4 @@ The ICARO [working team] is composed by researchers, students and professors ope
 [Data Collection and Preprocessing]:<https://github.com/danioxoli/ICARO_D4CA/wiki/3.-Data-Collection-and-Preprocessing>
 [Data Analysis and Preliminary Results]:<https://github.com/danioxoli/ICARO_D4CA/wiki/4.-Data-Analysis-and-Preliminary-Results>
 [Conclusions and Further Work]:<https://github.com/danioxoli/ICARO_D4CA/wiki/5.-Conclusions-and-Further-Work>
-[Conclusions and Further Work]:<https://github.com/danioxoli/ICARO_D4CA/wiki/Acknowledgments>
+[Acknowledgments]:<https://github.com/danioxoli/ICARO_D4CA/wiki/Acknowledgments>
