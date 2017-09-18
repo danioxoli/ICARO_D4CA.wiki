@@ -29,7 +29,7 @@ The author would like to thank the - Planet Team (2017). Planet Application Prog
 
 _The authors declare that they have no competing interests. This Web page does not reproduce, re-transmit, disseminate, sell, distribute, publish, broadcast, circulate or commercially exploit the Third Party Content. Product derived from Third Party Content is published in the format of numerical and graphical results for didactic and research purpose only. The use of Third Party Content is limited to the one allowed by its respective provider or its licensor and is protected by applicable copyright law. Through this website you are able to link to other websites, the authors have no control over the nature, content and availability of those sites. The inclusion of any links does not necessarily imply a recommendation or endorse the views expressed within them._
 
-
+-> [Next Page]
 
 [D4CA]: <https://twitter.com/search?q=%23D4CA&src=typd>
 [DATA FOR CLIMATE ACTION CHALLENGE]: <http://www.dataforclimateaction.org>
@@ -40,3 +40,4 @@ _The authors declare that they have no competing interests. This Web page does n
 [Data Analysis and Preliminary Results]:<https://github.com/danioxoli/ICARO_D4CA/wiki/4.-Data-Analysis-and-Preliminary-Results>
 [Conclusions and Further Work]:<https://github.com/danioxoli/ICARO_D4CA/wiki/5.-Conclusions-and-Further-Work>
 [https://api.planet.com]:<https://api.planet.com>
+[Next Page]:<https://github.com/danioxoli/ICARO_D4CA/wiki/1.-Project-Objectives>
