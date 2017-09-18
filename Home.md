@@ -20,7 +20,10 @@ The executive summary of the work is presented as follows:
 
 -[Conclusions and Further Work]
 
--[Acknowledgments]
+
+## Acknowledgments
+
+The author would like to thank the - Planet Team (2017). Planet Application Program Interface: In Space for Life on Earth. San Francisco, CA. [https://api.planet.com] - for their precious
 
 ### Disclaimer
 
@@ -36,4 +39,4 @@ _The authors declare that they have no competing interests. This Web page does n
 [Data Collection and Preprocessing]:<https://github.com/danioxoli/ICARO_D4CA/wiki/3.-Data-Collection-and-Preprocessing>
 [Data Analysis and Preliminary Results]:<https://github.com/danioxoli/ICARO_D4CA/wiki/4.-Data-Analysis-and-Preliminary-Results>
 [Conclusions and Further Work]:<https://github.com/danioxoli/ICARO_D4CA/wiki/5.-Conclusions-and-Further-Work>
-[Acknowledgments]:<https://github.com/danioxoli/ICARO_D4CA/wiki/Acknowledgments>
+[https://api.planet.com]:<https://api.planet.com>
