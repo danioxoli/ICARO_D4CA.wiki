@@ -17,3 +17,4 @@ The ICARO [working team] is composed by researchers, students and professors ope
 [UN GLOBAL PULSE]: <http://www.unglobalpulse.org>
 [Project Purpose]:<https://github.com/danioxoli/ICARO_D4CA/wiki/1.-Project-Purpose/_edit>
 [Case study: Milan (Italy)]:<https://github.com/danioxoli/ICARO_D4CA/wiki/2.-Case-study:-Milan-(Italy)>
+[Data Collection and Preprocessing]:<https://github.com/danioxoli/ICARO_D4CA/wiki/3.-Data-Collection-and-Preprocessing>
