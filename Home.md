@@ -23,7 +23,7 @@ The executive summary of the work is presented as follows:
 
 ### Acknowledgments
 
-The author would like to thank: a) Planet Team (2017). Planet Application Program Interface: In Space for Life on Earth. San Francisco, CA. [https://api.planet.com] - for their precious
+The author would like to thank: a) _Planet Team (2017). Planet Application Program Interface: In Space for Life on Earth. San Francisco, CA. [https://api.planet.com]_ for their precious
 
 ### Disclaimer
 
