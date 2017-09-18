@@ -8,3 +8,6 @@ The **ICARO** project (_Traff**I**c and urbanization effe**C**ts on temper**A**t
 
 The ICARO [working team] is composed by researchers, students and professors operating in the field of [Geomatics], [Remote Sensing] and [GIS] at [Politencnico di Milano]. 
 
+- iii
+- iii
+
