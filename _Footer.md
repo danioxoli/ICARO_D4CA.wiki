@@ -1,6 +1,6 @@
 -> [Back to Home]
 
-ICARO - Copyright © 2017 Daniele Oxoli ..... - Politecnico Di Milano.
+ICARO - Copyright © 2017 Daniele Oxoli et al. - Politecnico Di Milano.
 
 E-mail: daniele.oxoli@polimi.it
 
