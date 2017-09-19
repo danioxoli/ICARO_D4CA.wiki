@@ -8,5 +8,6 @@
 
 [5] Arnfield, A. J. (2003). Two decades of urban climate research: a review of turbulence, exchanges of energy and water, and the urban heat island. International journal of climatology, 23(1), 1-26.
 
+[6] Bacci, P., & Maugeri, M. (1992). The urban heat island of Milan. Il Nuovo Cimento C, 15(4), 417-424.
 
 
