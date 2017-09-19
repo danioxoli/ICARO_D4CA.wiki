@@ -10,4 +10,5 @@
 
 [6] Bacci, P., & Maugeri, M. (1992). The urban heat island of Milan. Il Nuovo Cimento C, 15(4), 417-424.
 
+[7] Stewart, I. D., & Oke, T. R. (2012). Local climate zones for urban temperature studies. Bulletin of the American Meteorological Society, 93(12), 1879-1900.
 
