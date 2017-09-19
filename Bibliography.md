@@ -13,3 +13,5 @@
 [7] Stewart, I. D., & Oke, T. R. (2012). Local climate zones for urban temperature studies. Bulletin of the American Meteorological Society, 93(12), 1879-1900.
 
 [8] Loridan, T., Grimmond, C. S. B., Offerle, B. D., Young, D. T., Smith, T. E., Järvi, L., & Lindberg, F. (2011). Local-scale urban meteorological parameterization scheme (LUMPS): longwave radiation parameterization and seasonality-related developments. Journal of Applied Meteorology and Climatology, 50(1), 185-202.
+
+[9] Louiza, H., Zéroual, A., & Djamel, H. (2015). Impact of the Transport on the Urban Heat Island. International Journal for Traffic and Transport Engineering, 5(3).
