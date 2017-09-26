@@ -6,8 +6,9 @@ The project team...
 ## Research Team
 
 * **Daniele Oxoli**
+![](https://github.com/danioxoli/ICARO_D4CA/blob/master/pictures/d_oxoli.jpg)
 
-* **Giulia Ronchetti** ![](https://github.com/danioxoli/ICARO_D4CA/blob/master/pictures/d_oxoli.jpg)
+* **Giulia Ronchetti** 
 
 * **Monia Elisa Molinari**
 
@@ -22,4 +23,5 @@ The project team...
 
 * **Maria Antonia Brovelli** 
 
-* **Giovanna Sona** ![](https://github.com/danioxoli/ICARO_D4CA/blob/master/pictures/g_sona.jpg)
+* **Giovanna Sona** 
+![](https://github.com/danioxoli/ICARO_D4CA/blob/master/pictures/g_sona.jpg)
