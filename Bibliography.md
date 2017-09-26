@@ -18,3 +18,5 @@
 [8] Loridan, T., Grimmond, C. S. B., Offerle, B. D., Young, D. T., Smith, T. E., Järvi, L., & Lindberg, F. (2011). Local-scale urban meteorological parameterization scheme (LUMPS): longwave radiation parameterization and seasonality-related developments. Journal of Applied Meteorology and Climatology, 50(1), 185-202.
 
 [9] Louiza, H., Zéroual, A., & Djamel, H. (2015). Impact of the Transport on the Urban Heat Island. International Journal for Traffic and Transport Engineering, 5(3).
+
+[10] ISPRA (2013). Variazioni e tendenze degli estremi di temperatura e precipitazione in Italia. ISBN 978-88-448-0599-9. 
