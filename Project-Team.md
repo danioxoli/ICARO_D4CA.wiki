@@ -15,5 +15,11 @@ The project team...
 
 * **Gabriele Prestifilippo**
 
+* **Maryam Lotfian**
+
 
 ## Scientific Advisors
+
+* **Maria Antonia Brovelli** 
+
+* **Giovanna Sona**
