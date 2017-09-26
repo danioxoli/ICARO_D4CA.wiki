@@ -5,9 +5,10 @@ The project team...
 
 ## Research Team
 
-* **Daniele Oxoli**
+* **Daniele Oxoli** , 
 
-![mmmmmmmmmsmskfnknfiewnbvienbvoebnvoebnvoebvnoebnvoebnvoebnvobneovbneovnbeobnoebvoebveobveiovnbeiobvie](https://github.com/danioxoli/ICARO_D4CA/blob/master/pictures/d_oxoli.jpg) mmmmmmmmmsmskfnknfiewnbvienbvoebnvoebnvoebvnoebnvoebnvoebnvobneovbneovnbeobnoebvoebveobveiovnbeiobvie
+![](https://github.com/danioxoli/ICARO_D4CA/blob/master/pictures/d_oxoli.jpg) 
+
 
 * **Giulia Ronchetti** 
 
