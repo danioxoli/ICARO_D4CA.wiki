@@ -7,7 +7,7 @@ The project team...
 
 * **Daniele Oxoli**
 
-![](https://github.com/danioxoli/ICARO_D4CA/blob/master/pictures/d_oxoli.jpg) mmmmmmmmmsmskfnknfiewnbvienbvoebnvoebnvoebvnoebnvoebnvoebnvobneovbneovnbeobnoebvoebveobveiovnbeiobvie
+![mmmmmmmmmsmskfnknfiewnbvienbvoebnvoebnvoebvnoebnvoebnvoebnvobneovbneovnbeobnoebvoebveobveiovnbeiobvie](https://github.com/danioxoli/ICARO_D4CA/blob/master/pictures/d_oxoli.jpg) mmmmmmmmmsmskfnknfiewnbvienbvoebnvoebnvoebvnoebnvoebnvoebnvobneovbneovnbeobnoebvoebveobveiovnbeiobvie
 
 * **Giulia Ronchetti** 
 
