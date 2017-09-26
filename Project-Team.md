@@ -5,15 +5,15 @@ The project team...
 
 ## Research Team
 
-* ####Daniele Oxoli
+* **Daniele Oxoli**
 
-* ####Giulia Ronchetti
+* **Giulia Ronchetti**
 
-* ####Monia Elisa Molinari
+* **Monia Elisa Molinari**
 
-* ####Marco Minghini
+* **Marco Minghini**
 
-* ####Gabriele Prestifilippo
+* **Gabriele Prestifilippo**
 
 
 ## Scientific Advisors
