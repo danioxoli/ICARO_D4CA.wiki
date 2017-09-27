@@ -14,6 +14,8 @@ Eng. Daniele Oxoli obtained the BSc degree in Civil and Environmental Engineerin
 
 * **Giulia Ronchetti, M.Sc.** 
 
+![](https://github.com/danioxoli/ICARO_D4CA/blob/master/pictures/g_ronchetti.png)
+
 Eng. Giulia Ronchetti obtained the BSc degree in Civil and Environmental Engineering at Università degli Studi di Parma (Italy) in 2012. In 2016, she obtained a full-marks MSc degree in Environmental and Land Planning Engineering at Politecnico di Milano (Italy) with a thesis on the use of multispectral and multitemporal UAV surveys in precision farming applications. Since November 2016, she is a PhD student in Environmental and Infrastructure Engineering at Department of Civil and Environmental Engineering at the Politecnico di Milano, with scholarship in Geodesy and Geomatics and her research focuses on remote sensing, photogrammetry and UAV surveys applied to environment and land management.
 
 * **Monia Elisa Molinari, PhD**
