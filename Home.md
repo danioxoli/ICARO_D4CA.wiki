@@ -39,7 +39,7 @@ _The authors declare that they have no competing interests. This Web page does n
 [project team]:<https://github.com/danioxoli/ICARO_D4CA/wiki/Project-Team>
 [Politecnico di Milano]:<https://www.polimi.it/en/home/>
 [Project Objectives]:<https://github.com/danioxoli/ICARO_D4CA/wiki/1.-Project-Objectives>
-[Case study: Milan (Italy)]:<https://github.com/danioxoli/ICARO_D4CA/wiki/2.-Case-study:-Milan-(Italy)>
+[Case study: Milan (Italy)]:<https://github.com/danioxoli/ICARO_D4CA/wiki/2.-Case-study:-Milan,-Italy>
 [Data Collection and Preprocessing]:<https://github.com/danioxoli/ICARO_D4CA/wiki/3.-Data-Collection-and-Preprocessing>
 [Data Analysis and Preliminary Results]:<https://github.com/danioxoli/ICARO_D4CA/wiki/4.-Data-Analysis-and-Preliminary-Results>
 [Conclusions and Further Work]:<https://github.com/danioxoli/ICARO_D4CA/wiki/5.-Conclusions-and-Further-Work>
