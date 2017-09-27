@@ -1,7 +1,8 @@
 ```sh
  $ work in progress ...
+
 ``` 
-The project team...
+The ICARO project team ...
 
 ## Research Team
 
