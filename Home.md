@@ -23,11 +23,12 @@ The executive summary of the work is presented as follows:
 
 ### Acknowledgments
 
-The author would like to thank: a) _Planet Team (2017). Planet Application Program Interface: In Space for Life on Earth. San Francisco, CA. [https://api.planet.com]_ for their precious
+The author would like to thank: a) _Planet Team (2017). Planet Application Program Interface: In Space for Life on Earth. San Francisco, CA. [https://api.planet.com]_ for their precious suppo
+
 
 ### Disclaimer
 
-_The authors declare that they have no competing interests. This Web page does not reproduce, re-transmit, disseminate, sell, distribute, publish, broadcast, circulate or commercially exploit the Third Party Content. Product derived from Third Party Content is published in the format of numerical and graphical results for didactic and research purpose only. The use of Third Party Content is limited to the one allowed by its respective provider or its licensor and is protected by applicable copyright law. Through this website you are able to link to other websites, the authors have no control over the nature, content and availability of those sites. The inclusion of any links does not necessarily imply a recommendation or endorse the views expressed within them._
+_The authors declare that they have no competing interests. This Web page does not reproduce, re-transmit, disseminate, sell, distribute, publish, broadcast, circulate or commercially exploit the Third Party Content. Product derived from Third Party Content is published in the format of numerical and graphical results for didactic and research purpose only. The use of Third Party Content is limited to the one allowed by its respective provider or its licensor and is protected by applicable copyright law. Through this website you are able to link to other websites, the authors have no control over the nature, content and availability of those sites. The inclusion of any links does not necessarily imply a recommendation or endorse the views expressed within them. The GNU licensing of the original material produced in this work does not cover any third party information Which can be retrieved from this work if not clearly specified_
 
 * [Bibliography]
 
