@@ -16,7 +16,7 @@ The executive summary of the work is presented as follows:
 
 1. [Data Collection and Preprocessing]
 
-1. -[Data Analysis and Preliminary Results]
+1. [Data Analysis and Preliminary Results]
 
 1. [Conclusions and Further Work]
 
