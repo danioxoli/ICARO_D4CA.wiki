@@ -23,7 +23,7 @@ The executive summary of the work is presented as follows:
 
 ### Acknowledgments
 
-The author would like to thank: _Planet Team (2017). Planet Application Program Interface: In Space for Life on Earth. San Francisco, CA. [https://api.planet.com]_ for providing us with satellite imagery and the _Google - Waze Research Program (2017)_ for providing us with access to Waze data and support through the _Waze Connected Citizens Program_.
+The author would like to thank the _Planet Team (2017). Planet Application Program Interface: In Space for Life on Earth. San Francisco, CA. [https://api.planet.com]_ for providing us with satellite imagery and the _Google - Waze Research Program (2017)_ for providing us with access to Waze data and support through the _Waze Connected Citizens Program_. The author whish to collaborate with both companies in the future development of this research work.
 
 
 ### Disclaimer
