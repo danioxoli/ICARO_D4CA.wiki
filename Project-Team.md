@@ -14,6 +14,8 @@ Eng. Daniele Oxoli obtained the BSc degree in Civil and Environmental Engineerin
 
 * **Giulia Ronchetti, M.Sc.** 
 
+Eng. Giulia Ronchetti obtained the BSc degree in Civil and Environmental Engineering at Università degli Studi di Parma in 2012. In 2016, she obtained a full-marks MSc degree in Environmental and Land Planning Engineering at Politecnico di Milano with a thesis on the use of multispectral and multitemporal UAV surveys in precision farming applications. Since November 2016, she is a PhD student in Environmental and Infrastructure Engineering at Department of Civil and Environmental Engineering at the Politecnico of Milan, with scholarship in Geodesy and Geomatics and her research focuses on remote sensing, photogrammetry and UAV surveys applied to environment and land management.
+
 * **Monia Elisa Molinari, PhD**
 
 ![](https://github.com/danioxoli/ICARO_D4CA/blob/master/pictures/m_molinari.jpg)
@@ -35,6 +37,8 @@ Eng. Gabriele Prestifilippo obtained a BSc degree in Computer Engineering at Uni
 * **Maryam Lotfian, M.Sc.**
 
 ![](https://github.com/danioxoli/ICARO_D4CA/blob/master/pictures/m_loftian.jpg)
+
+Eng. Maryam Lotfian obtained a BSc degree in Geomatics Engineering at Tehran University (Iran) in 2013. In 2016 she obtained a MSc in Environmental and Geomatics Engineering at Politecnico di Milano with a thesis on Remote Sensing (RS), using satellite imageries to classify the city of Milan (Italy) to different climate zones based on their thermal and physical characteristics. 
 
 
 ## Scientific Advisors
