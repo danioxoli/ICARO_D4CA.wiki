@@ -19,6 +19,6 @@
 
 [9] Louiza, H., Zéroual, A., & Djamel, H. (2015). Impact of the Transport on the Urban Heat Island. International Journal for Traffic and Transport Engineering, 5(3).
 
-[10]  
+[10] Chow, W. T., Salamanca, F., Georgescu, M., Mahalov, A., Milne, J. M., & Ruddell, B. L. (2014). A multi-method and multi-scale approach for estimating city-wide anthropogenic heat fluxes. Atmospheric environment, 99, 64-76.
 
-[11]ISPRA (2013). Variazioni e tendenze degli estremi di temperatura e precipitazione in Italia. ISBN 978-88-448-0599-9. 
+[11] ISPRA (2013). Variazioni e tendenze degli estremi di temperatura e precipitazione in Italia. ISBN 978-88-448-0599-9. 
