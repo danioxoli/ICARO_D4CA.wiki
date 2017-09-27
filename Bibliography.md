@@ -22,3 +22,5 @@
 [10] Chow, W. T., Salamanca, F., Georgescu, M., Mahalov, A., Milne, J. M., & Ruddell, B. L. (2014). A multi-method and multi-scale approach for estimating city-wide anthropogenic heat fluxes. Atmospheric environment, 99, 64-76.
 
 [11] ISPRA (2013). Variazioni e tendenze degli estremi di temperatura e precipitazione in Italia. ISBN 978-88-448-0599-9. 
+
+[12] Ichinose, T., Shimodozono, K., & Hanaki, K. (1999). Impact of anthropogenic heat on urban climate in Tokyo. Atmospheric Environment, 33(24), 3897-3909.
