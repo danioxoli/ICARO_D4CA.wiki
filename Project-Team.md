@@ -10,7 +10,7 @@ The ICARO project team ...
 
 ![](https://github.com/danioxoli/ICARO_D4CA/blob/master/pictures/d_oxoli.jpg) 
 
-Eng. Daniele Oxoli obtained the BSc degree in Civil and Environmental Engineering at Politecnico di Milano in 2013. In 2015, he obtained a full-marks MSc degree in Environmental and Geomatic Engineering at Politecnico di Milano with a thesis on the combined use of GIS technologies together with hydrological and hydraulic modelling to investigate the effects of the urbanization on surface runoff for Como City (Italy). Since November 2015, he is a PhD student in Geomatics at the GEOlab of the Politecnico of Milan and his research focuses on GIS science and Open Source technologies applied to smart land management and disaster risk reduction. He is Charter Member of OSGeo since 2017 and Vice-President of the PoliMappers the Politecnico di Milano chapter of YouthMappers association.
+Eng. Daniele Oxoli obtained the BSc degree in Civil and Environmental Engineering at Politecnico di Milano in 2013. In 2015, he obtained a full-marks MSc degree in Environmental and Geomatic Engineering at Politecnico di Milano with a thesis on the combined use of GIS technologies together with hydrological and hydraulic modelling to investigate the effects of the urbanization on surface runoff for Como City (Italy). Since November 2015, he is a PhD student in Geomatics at the GEOlab of the Politecnico of Milan and his research focuses on GIS science and Open Source technologies applied to smart land management and disaster risk reduction. He has been Charter Member of OSGeo since 2017 and Vice-President of the PoliMappers the Politecnico di Milano chapter of YouthMappers association.
 
 * **Giulia Ronchetti, M.Sc.** 
 
@@ -18,7 +18,7 @@ Eng. Daniele Oxoli obtained the BSc degree in Civil and Environmental Engineerin
 
 ![](https://github.com/danioxoli/ICARO_D4CA/blob/master/pictures/m_molinari.jpg)
 
-Dr. Monia Molinari obtained the MSc with honors in Environmental and Land Planning Engineering at Politecnico di Milano in 2008. In 2012 she obtained the PhD in Earth Sciences at the Università degli studi di Pavia with a thesis on an open source GIS-embedded approach for landslide modeling in innovative early warning monitoring systems. During and after the PhD she collaborated with the University of Applied Sciences and Arts of Southern Switzerland (SUPSI). Since 2014 she is a temporary research fellow at the GEOLab of Politecnico di Milano. She is Charter Member of OSGeo since 2016.
+Dr. Monia Molinari obtained the MSc with honors in Environmental and Land Planning Engineering at Politecnico di Milano in 2008. In 2012 she obtained the PhD in Earth Sciences at the Università degli studi di Pavia with a thesis on an open source GIS-embedded approach for landslide modeling in innovative early warning monitoring systems. During and after the PhD she collaborated with the University of Applied Sciences and Arts of Southern Switzerland (SUPSI). Since 2014 she is a temporary research fellow at the GEOLab of Politecnico di Milano. She has been Charter Member of OSGeo since 2016.
 
 * **Marco Minghini, PhD**
 
@@ -30,7 +30,7 @@ Dr. Marco Minghini obtained a BSc degree with honors in Environmental Engineerin
 
 ![](https://github.com/danioxoli/ICARO_D4CA/blob/master/pictures/g_prestifilippo.png)
 
-Eng. Gabriele Prestifilippo obtained a BSc degree in Computer Engineering at Università degli Studi di Catania (Italy) in 2014. In 2016 he obtained a MSc in Computer Science and Engineering at Politecnico di Milano with a thesis on Geographic Information Systems (GIS), creating a web application to visualize and analyze multidimensional datasets in more than three dimensions. He is a contributor to FOSS community. He is interested in full-stack web development and he is reasearching about web technologies involved in the GIS. He is Charter Member of OSGeo since 2017.
+Eng. Gabriele Prestifilippo obtained a BSc degree in Computer Engineering at Università degli Studi di Catania (Italy) in 2014. In 2016 he obtained a MSc in Computer Science and Engineering at Politecnico di Milano with a thesis on Geographic Information Systems (GIS), creating a web application to visualize and analyze multidimensional datasets in more than three dimensions. He is a contributor to FOSS community. He is interested in full-stack web development and he is reasearching about web technologies involved in the GIS. He has been Charter Member of OSGeo since 2017.
 
 * **Maryam Lotfian, M.Sc.**
 
