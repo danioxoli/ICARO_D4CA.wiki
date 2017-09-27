@@ -12,11 +12,11 @@ The project team...
 
 * **Giulia Ronchetti** 
 
-* **Monia Elisa Molinari**
+* **Monia Elisa Molinari, PhD**
 
 ![](https://github.com/danioxoli/ICARO_D4CA/blob/master/pictures/m_molinari.jpg)
 
-* **Marco Minghini**
+* **Marco Minghini, PhD**
 
 ![](https://github.com/danioxoli/ICARO_D4CA/blob/master/pictures/m_minghini.jpg)
 
@@ -31,10 +31,14 @@ The project team...
 
 ## Scientific Advisors
 
-* **Maria Antonia Brovelli** 
+* **Maria Antonia Brovelli, PhD** 
 
 ![](https://github.com/danioxoli/ICARO_D4CA/blob/master/pictures/m_brovelli.jpg)
 
-* **Giovanna Sona** 
+Full Professor, Civil and Environmental Engineering Dept., Politecnico di Milano
+
+* **Giovanna Sona, PhD** 
 
 ![](https://github.com/danioxoli/ICARO_D4CA/blob/master/pictures/g_sona.jpg)
+
+Assistant Professor, Civil and Environmental Engineering Dept., Politecnico di Milano
