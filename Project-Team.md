@@ -5,12 +5,12 @@ The project team...
 
 ## Research Team
 
-* **Daniele Oxoli** , 
+* **Daniele Oxoli, M.Sc.** 
 
 ![](https://github.com/danioxoli/ICARO_D4CA/blob/master/pictures/d_oxoli.jpg) 
 
 
-* **Giulia Ronchetti** 
+* **Giulia Ronchetti, M.Sc.** 
 
 * **Monia Elisa Molinari, PhD**
 
@@ -20,11 +20,11 @@ The project team...
 
 ![](https://github.com/danioxoli/ICARO_D4CA/blob/master/pictures/m_minghini.jpg)
 
-* **Gabriele Prestifilippo**
+* **Gabriele Prestifilippo, M.Sc.**
 
 ![](https://github.com/danioxoli/ICARO_D4CA/blob/master/pictures/g_prestifilippo.png)
 
-* **Maryam Lotfian**
+* **Maryam Lotfian, M.Sc.**
 
 ![](https://github.com/danioxoli/ICARO_D4CA/blob/master/pictures/m_loftian.jpg)
 
