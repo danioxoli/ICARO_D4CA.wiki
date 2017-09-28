@@ -23,7 +23,7 @@ The executive summary of the work is presented as follows:
 
 ### Acknowledgments
 
-The complention of this undertaking could not have been possible without the support of the _Data for Climate Action - UN Global Pulse_ commitee to which goes the first acknowledge. The authors sincerely thank the _Planet Team (2017). Planet Application Program Interface: In Space for Life on Earth. San Francisco, CA. [https://api.planet.com]_ for providing us with satellite imagery and the _Google - Waze Research Program (2017)_ for providing us with access to Waze data and support through the _Waze Connected Citizens Program_. The authors whish to continue collaborate with both companies in the future development of this research work. An acknowledge is dedicate finally to the _PRIN project URBAN-GEO BIG DATA_ for providing authors with funds and valuable input to this work.
+The complention of this undertaking could not have been possible without the support of the _Data for Climate Action - UN Global Pulse_ commitee to which goes the first acknowledge. The authors sincerely thanks to the _Planet Team (2017). Planet Application Program Interface: In Space for Life on Earth. San Francisco, CA. [https://api.planet.com]_ for providing us with satellite imagery and the _Google - Waze Research Program (2017)_ for providing us with access to Waze data and support through the _Waze Connected Citizens Program_. The authors whish to continue collaborate with both companies in the future development of this research work. An acknowledge is dedicate finally to the _PRIN project URBAN-GEO BIG DATA_ for providing authors with funds and valuable input to this work.
 
 
 ### Disclaimer
