@@ -24,3 +24,7 @@
 [11] ISPRA (2013). Variazioni e tendenze degli estremi di temperatura e precipitazione in Italia. ISBN 978-88-448-0599-9. 
 
 [12] Ichinose, T., Shimodozono, K., & Hanaki, K. (1999). Impact of anthropogenic heat on urban climate in Tokyo. Atmospheric Environment, 33(24), 3897-3909.
+
+[13] Vincent, L. A., Zhang, X., Bonsal, B. R., & Hogg, W. D. (2002). Homogenization of daily temperatures over Canada. Journal of Climate, 15(11), 1322-1334.
+
+[14] Cleveland, R. B., Cleveland, W. S., & Terpenning, I. (1990). STL: A seasonal-trend decomposition procedure based on loess. Journal of Official Statistics, 6(1), 3.
