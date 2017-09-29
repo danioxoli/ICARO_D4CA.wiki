@@ -4,9 +4,9 @@
  $ work in progress ...
 ``` 
 
-The **ICARO** project (_Traff_**I**_c and urbanization effe_**C**_ts on temper_**A**_ture in the u_**R**_ban envir_**O**_nment_)  has started on June 2017 as input of the [D4CA] - [DATA FOR CLIMATE ACTION CHALLENGE]. D4CA challenge is promoted by the [UN GLOBAL PULSE] with the aim of _connecting researchers around the world with data and tools from leading companies to enable data-driven climate solutions_.
+The project **ICARO** (Traff_**I**_c and urbanization effe_**C**_ts on temper_**A**_ture in the u_**R**_ban envir_**O**_nment) started in June 2017 as an application for the [DATA FOR CLIMATE ACTION CHALLENGE (D4CA)]. D4CA was promoted by the [UN Global Pulse] with the aim of _connecting researchers around the world with data and tools from leading companies to enable data-driven climate solutions_.
 
-The ICARO [Project Team] is composed of researchers, students and professors operating in the field of Geomatics, Remote Sensing and Geographic Information Systems at [Politecnico di Milano]. 
+ICARO [Project Team] is composed of Professors, Researchers and PhD students working in the fields of Geomatics, Remote Sensing and Geographic Information Systems (GIS) at [Politecnico di Milano], Italy. 
 
 The executive summary of the work is presented as follows:
 
@@ -27,16 +27,15 @@ The [Project Team] gratefully acknowledges support from the _Data for Climate Ac
 
 ### Disclaimer
 
-_The authors declare that they have no competing interests. This Web page does not reproduce, re-transmit, disseminate, sell, distribute, publish, broadcast, circulate or commercially exploit the Third Party Content. Product derived from Third Party Content is published in the format of numerical and graphical results for didactic and research purpose only. The GNU General Public Licens associated to the original material produced within this work does not cover any information attribueted by the authors to Third Party if not specified. The use of Third Party Content is limited to the one allowed by its respective provider or its licensor and is protected by applicable copyright law. Through this website you are able to link to other websites, the authors have no control over the nature, content and availability of those sites. The inclusion of any links does not necessarily imply a recommendation or endorse the views expressed within them._ 
+_The authors declare that they have no competing interests. This web page does not reproduce, re-transmit, disseminate, sell, distribute, publish, broadcast, circulate or commercially exploit Third-Party Content. Products derived from Third-Party Content are published in the format of numerical and graphical results for didactic and research purpose only. The GNU General Public Licens associated to the original material produced within this work does not cover any information attributed by the authors to Third-Parties if not specified. The use of Third-Party Content is limited to the one allowed by the specific provider or its licensor and is protected by applicable copyright law. This website provides links to other websites, but the authors have no control over the nature, content and availability of those websites. The inclusion of links does not necessarily imply a recommendation neither endorses the views expressed within them._ 
 
 * [References]
 
 -> [Next Page]
 
 [Project Team]:<https://github.com/danioxoli/ICARO_D4CA/wiki/Project-Team>
-[D4CA]: <https://twitter.com/search?q=%23D4CA&src=typd>
-[DATA FOR CLIMATE ACTION CHALLENGE]: <http://www.dataforclimateaction.org>
-[UN GLOBAL PULSE]: <http://www.unglobalpulse.org>
+[DATA FOR CLIMATE ACTION CHALLENGE (D4CA)]: <http://www.dataforclimateaction.org>
+[UN Global Pulse]: <http://www.unglobalpulse.org>
 [Politecnico di Milano]:<https://www.polimi.it/en/home/>
 [Project Objectives]:<https://github.com/danioxoli/ICARO_D4CA/wiki/1.-Project-Objectives>
 [Case study: Milan, Italy]:<https://github.com/danioxoli/ICARO_D4CA/wiki/2.-Case-study:-Milan,-Italy>
