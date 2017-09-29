@@ -23,13 +23,13 @@ The executive summary of the work is presented as follows:
 
 ### Acknowledgments
 
-The [Project Team] gratefully acknowledges support from the _Data for Climate Action - UN Global Pulse_ committee. The authors would like to sincerely thank the Planet Team [ [16] ] for providing access to satellite imagery, and the Google - [Waze] Research Program for providing access to Waze data and offering support through the [Waze Connected Citizens Program (CCP)]. The authors wish to continue collaborate with both companies in the future development of this research work. Finally, theis work was partially supported by [URBAN-GEO BIG DATA], a Project of National Interest (PRIN) funded by the Italian Ministry of Education, University and Research (MIUR) – id. 20159CNLW8.
+The [Project Team] gratefully acknowledges support from the _Data for Climate Action - UN Global Pulse_ committee. The authors would like to sincerely thank the **Planet Team** [ [16] ] for providing access to satellite imagery, and the **Google - Waze Research Program** for providing access to [Waze] data and offering support through the [Waze Connected Citizens Program (CCP)]. <!-- The authors express their wish to continue the collaboration with both companies in the future development of this research work. -->Finally, this work was partially supported by [URBAN-GEO BIG DATA], a Project of National Interest (PRIN) funded by the Italian Ministry of Education, University and Research (MIUR) – id. 20159CNLW8.
 
 ### Disclaimer
 
 _The authors declare that they have no competing interests. This Web page does not reproduce, re-transmit, disseminate, sell, distribute, publish, broadcast, circulate or commercially exploit the Third Party Content. Product derived from Third Party Content is published in the format of numerical and graphical results for didactic and research purpose only. The GNU General Public Licens associated to the original material produced within this work does not cover any information attribueted by the authors to Third Party if not specified. The use of Third Party Content is limited to the one allowed by its respective provider or its licensor and is protected by applicable copyright law. Through this website you are able to link to other websites, the authors have no control over the nature, content and availability of those sites. The inclusion of any links does not necessarily imply a recommendation or endorse the views expressed within them._ 
 
-* [Bibliography]
+* [References]
 
 -> [Next Page]
 
@@ -46,7 +46,7 @@ _The authors declare that they have no competing interests. This Web page does n
 [Waze]:<https://www.waze.com>
 [Conclusions and Future Work]:<https://github.com/danioxoli/ICARO_D4CA/wiki/5.-Conclusions-and-Further-Work>
 [https://api.planet.com]:<https://api.planet.com>
-[Bibliography]:<https://github.com/danioxoli/ICARO_D4CA/wiki/Bibliography>
+[References]:<https://github.com/danioxoli/ICARO_D4CA/wiki/References>
 [Next Page]:<https://github.com/danioxoli/ICARO_D4CA/wiki/1.-Project-Objectives>
 [URBAN-GEO BIG DATA]:<http://www.urbangeobigdata.it/>
 [16]:<https://api.planet.com>
