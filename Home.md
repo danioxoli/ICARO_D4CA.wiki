@@ -6,24 +6,24 @@
 
 The **ICARO** project (_Traff_**I**_c and urbanization effe_**C**_ts on temper_**A**_ture in the u_**R**_ban envir_**O**_nment_)  has started on June 2017 as input of the [D4CA] - [DATA FOR CLIMATE ACTION CHALLENGE]. D4CA challenge is promoted by the [UN GLOBAL PULSE] with the aim of _connecting researchers around the world with data and tools from leading companies to enable data-driven climate solutions_.
 
-The ICARO [project team] is composed by researchers, students and professors operating in the field of Geomatics, Remote Sensing and Geographic Information Systems at [Politecnico di Milano]. 
+The ICARO [Project Team] is composed of researchers, students and professors operating in the field of Geomatics, Remote Sensing and Geographic Information Systems at [Politecnico di Milano]. 
 
 The executive summary of the work is presented as follows:
 
 1. [Project Objectives]
 
-1. [Case study: Milan (Italy)]
+2. [Case study: Milan, Italy]
 
-1. [Data Collection and Preprocessing]
+3. [Data Collection and Preprocessing]
 
-1. [Data Analysis and Preliminary Results]
+4. [Data Analysis and Preliminary Results]
 
-1. [Conclusions and Further Work]
+5. [Conclusions and FutureWork]
 
 
 ### Acknowledgments
 
-The complention of this undertaking could not have been possible without the support of the _Data for Climate Action - UN Global Pulse_ commitee to which goes the first acknowledge. The authors sincerely thanks to the _Planet Team (2017). Planet Application Program Interface: In Space for Life on Earth. San Francisco, CA. [https://api.planet.com]_ for providing us with satellite imagery and the _Google - Waze Research Program (2017)_ for providing us with access to Waze data and support through the _Waze Connected Citizens Program_. The authors whish to continue collaborate with both companies in the future development of this research work. An acknowledge is dedicate finally to the _PRIN project URBAN-GEO BIG DATA_ for providing authors with valuable inputs to this work.
+The [Project Team] gratefully acknowledges support from the _Data for Climate Action - UN Global Pulse_ committee. The authors would like to sincerely thank the Planet Team [] for providing access to satellite imagery, and the _Google - Waze Research Program [] for providing access to Waze data and offering support through the [WAZE Connected Citizens Program (CCP)]. The authors whish to continue collaborate with both companies in the future development of this research work. An acknowledge is dedicate finally to the _PRIN project URBAN-GEO BIG DATA_ for providing authors with valuable inputs to this work.
 
 
 ### Disclaimer
@@ -34,16 +34,17 @@ _The authors declare that they have no competing interests. This Web page does n
 
 -> [Next Page]
 
+[Project Team]:<https://github.com/danioxoli/ICARO_D4CA/wiki/Project-Team>
 [D4CA]: <https://twitter.com/search?q=%23D4CA&src=typd>
 [DATA FOR CLIMATE ACTION CHALLENGE]: <http://www.dataforclimateaction.org>
 [UN GLOBAL PULSE]: <http://www.unglobalpulse.org>
-[project team]:<https://github.com/danioxoli/ICARO_D4CA/wiki/Project-Team>
 [Politecnico di Milano]:<https://www.polimi.it/en/home/>
 [Project Objectives]:<https://github.com/danioxoli/ICARO_D4CA/wiki/1.-Project-Objectives>
-[Case study: Milan (Italy)]:<https://github.com/danioxoli/ICARO_D4CA/wiki/2.-Case-study:-Milan,-Italy>
+[Case study: Milan, Italy]:<https://github.com/danioxoli/ICARO_D4CA/wiki/2.-Case-study:-Milan,-Italy>
 [Data Collection and Preprocessing]:<https://github.com/danioxoli/ICARO_D4CA/wiki/3.-Data-Collection-and-Preprocessing>
 [Data Analysis and Preliminary Results]:<https://github.com/danioxoli/ICARO_D4CA/wiki/4.-Data-Analysis-and-Preliminary-Results>
-[Conclusions and Further Work]:<https://github.com/danioxoli/ICARO_D4CA/wiki/5.-Conclusions-and-Further-Work>
+[WAZE Connected Citizens Program (CCP)]:<https://wiki.waze.com/wiki/Connected_Citizens_Program>
+[Conclusions and Future Work]:<https://github.com/danioxoli/ICARO_D4CA/wiki/5.-Conclusions-and-Further-Work>
 [https://api.planet.com]:<https://api.planet.com>
 [Bibliography]:<https://github.com/danioxoli/ICARO_D4CA/wiki/Bibliography>
 [Next Page]:<https://github.com/danioxoli/ICARO_D4CA/wiki/1.-Project-Objectives>
