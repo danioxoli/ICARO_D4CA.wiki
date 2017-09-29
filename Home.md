@@ -20,9 +20,6 @@ The executive summary of the work is presented as follows:
 
 5. [Conclusions and Future Work]
 
-[References]
-
-[Project Team]
 
 ### Acknowledgments
 
@@ -33,7 +30,7 @@ The [Project Team] gratefully acknowledges support from the _Data for Climate Ac
 _The authors declare that they have no competing interests. This web page does not reproduce, re-transmit, disseminate, sell, distribute, publish, broadcast, circulate or commercially exploit Third-Party Content. Products derived from Third-Party Content are published in the format of numerical and graphical results for didactic and research purpose only. The GNU General Public Licens associated to the original material produced within this work does not cover any information attributed by the authors to Third-Parties if not specified. The use of Third-Party Content is limited to the one allowed by the specific provider or its licensor and is protected by applicable copyright law. This website provides links to other websites, but the authors have no control over the nature, content and availability of those websites. The inclusion of links does not necessarily imply a recommendation neither endorses the views expressed within them._ 
 
 
-[Next to Section 2] <br>
+[Next to Section 2] **|** [References] <br>
 
 [Project Team]:<https://github.com/danioxoli/ICARO_D4CA/wiki/Project-Team>
 [DATA FOR CLIMATE ACTION CHALLENGE (D4CA)]: <http://www.dataforclimateaction.org>
