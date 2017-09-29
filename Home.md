@@ -23,8 +23,7 @@ The executive summary of the work is presented as follows:
 
 ### Acknowledgments
 
-The [Project Team] gratefully acknowledges support from the _Data for Climate Action - UN Global Pulse_ committee. The authors would like to sincerely thank the Planet Team [] for providing access to satellite imagery, and the _Google - Waze Research Program [] for providing access to Waze data and offering support through the [WAZE Connected Citizens Program (CCP)]. The authors whish to continue collaborate with both companies in the future development of this research work. An acknowledge is dedicate finally to the _PRIN project URBAN-GEO BIG DATA_ for providing authors with valuable inputs to this work.
-
+The [Project Team] gratefully acknowledges support from the _Data for Climate Action - UN Global Pulse_ committee. The authors would like to sincerely thank the Planet Team [ [16] ] for providing access to satellite imagery, and the Google - [Waze] Research Program for providing access to Waze data and offering support through the [Waze Connected Citizens Program (CCP)]. The authors wish to continue collaborate with both companies in the future development of this research work. Finally, theis work was partially supported by [URBAN-GEO BIG DATA], a Project of National Interest (PRIN) funded by the Italian Ministry of Education, University and Research (MIUR) – id. 20159CNLW8.
 
 ### Disclaimer
 
@@ -43,8 +42,11 @@ _The authors declare that they have no competing interests. This Web page does n
 [Case study: Milan, Italy]:<https://github.com/danioxoli/ICARO_D4CA/wiki/2.-Case-study:-Milan,-Italy>
 [Data Collection and Preprocessing]:<https://github.com/danioxoli/ICARO_D4CA/wiki/3.-Data-Collection-and-Preprocessing>
 [Data Analysis and Preliminary Results]:<https://github.com/danioxoli/ICARO_D4CA/wiki/4.-Data-Analysis-and-Preliminary-Results>
-[WAZE Connected Citizens Program (CCP)]:<https://wiki.waze.com/wiki/Connected_Citizens_Program>
+[Waze Connected Citizens Program (CCP)]:<https://wiki.waze.com/wiki/Connected_Citizens_Program>
+[Waze]:<https://www.waze.com>
 [Conclusions and Future Work]:<https://github.com/danioxoli/ICARO_D4CA/wiki/5.-Conclusions-and-Further-Work>
 [https://api.planet.com]:<https://api.planet.com>
 [Bibliography]:<https://github.com/danioxoli/ICARO_D4CA/wiki/Bibliography>
 [Next Page]:<https://github.com/danioxoli/ICARO_D4CA/wiki/1.-Project-Objectives>
+[URBAN-GEO BIG DATA]:<http://www.urbangeobigdata.it/>
+[16]:<https://api.planet.com>
