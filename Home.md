@@ -31,7 +31,7 @@ _The authors declare that they have no competing interests. This web page does n
 
 * [References]
 
--> [Next Page]
+[Next to Section 2] <br>
 
 [Project Team]:<https://github.com/danioxoli/ICARO_D4CA/wiki/Project-Team>
 [DATA FOR CLIMATE ACTION CHALLENGE (D4CA)]: <http://www.dataforclimateaction.org>
@@ -46,6 +46,6 @@ _The authors declare that they have no competing interests. This web page does n
 [Conclusions and Future Work]:<https://github.com/danioxoli/ICARO_D4CA/wiki/5.-Conclusions-and-Further-Work>
 [https://api.planet.com]:<https://api.planet.com>
 [References]:<https://github.com/danioxoli/ICARO_D4CA/wiki/References>
-[Next Page]:<https://github.com/danioxoli/ICARO_D4CA/wiki/1.-Project-Objectives>
+[Next to Section 2]:<https://github.com/danioxoli/ICARO_D4CA/wiki/1.-Project-Objectives>
 [URBAN-GEO BIG DATA]:<http://www.urbangeobigdata.it/>
 [16]:<https://api.planet.com>
