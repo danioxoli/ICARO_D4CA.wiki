@@ -6,13 +6,13 @@ The ICARO project team ...
 
 ## Research Team
 
-* **Daniele Oxoli, M.Sc.** 
+* **Daniele Oxoli, MSc** 
 
 ![](https://github.com/danioxoli/ICARO_D4CA/blob/master/pictures/d_oxoli.jpg) 
 
 Eng. Daniele Oxoli obtained the BSc degree in Civil and Environmental Engineering at Politecnico di Milano (Italy) in 2013. In 2015, he obtained a full-marks MSc degree in Environmental and Geomatic Engineering at Politecnico di Milano with a thesis on the combined use of GIS technologies together with hydrological and hydraulic modelling to investigate urbanization effects on surface runoff for Como City (Italy). Since November 2015, he is a PhD student in Geomatics at the GEOlab of the Politecnico of Milano and his research focuses on GIS science and open source technologies applied to smart land management and disaster risk reduction. He has been Charter Member of OSGeo since 2017 and Vice-President of PoliMappers (the Politecnico di Milano chapter of YouthMappers association).
 
-* **Giulia Ronchetti, M.Sc.** 
+* **Giulia Ronchetti, MSc** 
 
 ![](https://github.com/danioxoli/ICARO_D4CA/blob/master/pictures/g_ronchetti.png)
 
@@ -28,15 +28,15 @@ Dr. Monia Molinari obtained the MSc with honors in Environmental and Land Planni
 
 ![](https://github.com/danioxoli/ICARO_D4CA/blob/master/pictures/m_minghini.jpg)
 
-Dr. Marco Minghini compleetd his studies at Politecnico di Milano, where he obtained a BSc degree with honors in Environmental Engineering in 2008, an MSc degree with honors in Environmental and Geomatic Engineering in 2010, and a PhD with merit in Environmental and Infrastructures Engineering in 2014. Since 2014, he is a Postdoctoral Research Fellow at the GEOlab of Politecnico di Milano. Driven by the use of open source software, his current research focuses on Web Mapping, VGI, Citizen Science, OpenStreetMap, Land Use/Cover change. He was a member of the past COST Action TD1202 "Mapping and the Citizen Sensor" and COST Action IC1203 “ENERGIC” and he is a member of the Citizen Science COST Action CA15212. He is a Charter Member of OSGeo, the Secretary of ISPRS WG IV/4 “Collaborative Crowdsourced Cloud Mapping (C³M)”, and a Voting Member of the Humanitarian OpenStreetMap Team. He was the Secretary of FOSS4G Europe 2015. He has co-authored about 50 international research papers.
+Dr. Marco Minghini compleetd his studies at Politecnico di Milano, where he obtained a BSc degree with honors in Environmental Engineering in 2008, an MSc degree with honors in Environmental and Geomatic Engineering in 2010, and a PhD with merit in Environmental and Infrastructures Engineering in 2014. Since 2014, he is a Postdoctoral Research Fellow at the GEOlab of Politecnico di Milano. Driven by the use of open source software, his current research spans the domains of GIS and Remote Sensing and focuses on Web Mapping, VGI, Citizen Science, OpenStreetMap, Land Use/Cover change. He is currently a member of the Citizen Science COST Action CA15212. He is a Charter Member of the Open Source Geospatial Foundation (OSGeo), the Secretary of ISPRS WG IV/4 “Collaborative Crowdsourced Cloud Mapping (C³M)”, and a Voting Member of the Humanitarian OpenStreetMap Team (HOT). He was the Secretary of FOSS4G Europe 2015. He has co-authored more than 50 international research papers.
 
-* **Gabriele Prestifilippo, M.Sc.**
+* **Gabriele Prestifilippo, MSc**
 
 ![](https://github.com/danioxoli/ICARO_D4CA/blob/master/pictures/g_prestifilippo.png)
 
 Eng. Gabriele Prestifilippo obtained a BSc degree in Computer Engineering at Università degli Studi di Catania (Italy) in 2014. In 2016 he obtained a MSc in Computer Science and Engineering at Politecnico di Milano with a thesis on Geographic Information Systems (GIS), creating a web application to visualize and analyze multidimensional datasets in more than three dimensions. He is a contributor to FOSS community. He is interested in full-stack web development and he is reasearching about web technologies involved in the GIS. He has been Charter Member of OSGeo since 2017.
 
-* **Maryam Lotfian, M.Sc.**
+* **Maryam Lotfian, MSc**
 
 ![](https://github.com/danioxoli/ICARO_D4CA/blob/master/pictures/m_loftian.jpg)
 
