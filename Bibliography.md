@@ -28,3 +28,5 @@
 [13] Vincent, L. A., Zhang, X., Bonsal, B. R., & Hogg, W. D. (2002). Homogenization of daily temperatures over Canada. Journal of Climate, 15(11), 1322-1334.
 
 [14] Cleveland, R. B., Cleveland, W. S., & Terpenning, I. (1990). STL: A seasonal-trend decomposition procedure based on loess. Journal of Official Statistics, 6(1), 3.
+
+[15] Grimmond, C. S. B., & Oke, T. R. (2002). Turbulent heat fluxes in urban areas: observations and a local-scale urban meteorological parameterization scheme (LUMPS). Journal of Applied Meteorology, 41(7), 792-810.
