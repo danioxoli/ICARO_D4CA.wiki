@@ -30,3 +30,5 @@
 [14] Cleveland, R. B., Cleveland, W. S., & Terpenning, I. (1990). STL: A seasonal-trend decomposition procedure based on loess. Journal of Official Statistics, 6(1), 3.
 
 [15] Grimmond, C. S. B., & Oke, T. R. (2002). Turbulent heat fluxes in urban areas: observations and a local-scale urban meteorological parameterization scheme (LUMPS). Journal of Applied Meteorology, 41(7), 792-810.
+
+[16] Planet Team (2017). Planet Application Program Interface: In Space for Life on Earth. San Francisco, CA. https://api.planet.com
