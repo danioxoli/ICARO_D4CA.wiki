@@ -44,7 +44,7 @@ _The authors declare that they have no competing interests. This web page does n
 [Waze]:<https://www.waze.com>
 [Conclusions and Future Work]:<https://github.com/danioxoli/ICARO_D4CA/wiki/5.-Conclusions-and-Further-Work>
 [https://api.planet.com]:<https://api.planet.com>
-[Reference List]:<https://github.com/danioxoli/ICARO_D4CA/wiki/References>
+[Reference List]:<https://github.com/danioxoli/ICARO_D4CA/wiki/Reference-List>
 [Next to Section 1]:<https://github.com/danioxoli/ICARO_D4CA/wiki/1.-Project-Objectives>
 [URBAN-GEO BIG DATA]:<http://www.urbangeobigdata.it/>
 [16]:<https://api.planet.com>
