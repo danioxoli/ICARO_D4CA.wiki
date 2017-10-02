@@ -32,3 +32,5 @@
 [15] Grimmond, C. S. B., & Oke, T. R. (2002). Turbulent heat fluxes in urban areas: observations and a local-scale urban meteorological parameterization scheme (LUMPS). Journal of Applied Meteorology, 41(7), 792-810.
 
 [16] Planet Team (2017). Planet Application Program Interface: In Space for Life on Earth. San Francisco, CA. https://api.planet.com
+
+[17] Santacruz, A. (2015). Image Classification with RandomForests in R and QGIS (2015). http://amsantac.co/blog/en/2015/11/28/classification-r.html
