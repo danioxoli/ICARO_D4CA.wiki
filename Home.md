@@ -4,7 +4,7 @@
  $ work in progress ...
 ``` 
 
-The project **ICARO** (Traff_**I**_c and urbanization effe_**C**_ts on temper_**A**_ture in the u_**R**_ban envir_**O**_nment) started in June 2017 as an application for the [DATA FOR CLIMATE ACTION CHALLENGE (D4CA)]. D4CA was promoted by the [UN Global Pulse] with the aim of _connecting researchers around the world with data and tools from leading companies to enable data-driven climate solutions_.
+The project **ICARO** (traff_**I**_c and urbanization effe_**C**_ts on temper_**A**_ture in the u_**R**_ban envir_**O**_nment) started in June 2017 as an application for the [DATA FOR CLIMATE ACTION CHALLENGE (D4CA)]. D4CA was promoted by the [UN Global Pulse] with the aim of _connecting researchers around the world with data and tools from leading companies to enable data-driven climate solutions_.
 
 ICARO [Project Team] is composed of Professors, Researchers and PhD students working in the fields of Geomatics, Remote Sensing and Geographic Information Systems (GIS) at [Politecnico di Milano], Italy. 
 
