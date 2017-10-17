@@ -11,7 +11,7 @@ The ICARO project team ...
 ![](https://github.com/danioxoli/ICARO_D4CA/blob/master/pictures/d_oxoli.jpg) 
 
 <p align="justify">
-Eng. Daniele Oxoli obtained the BSc degree in Civil and Environmental Engineering at Politecnico di Milano (Italy) in 2013. In 2015, he obtained a full-marks MSc degree in Environmental and Geomatic Engineering at Politecnico di Milano with a thesis on the combined use of GIS technologies together with hydrological and hydraulic modelling to investigate urbanization effects on surface runoff for Como City (Italy). Since November 2015, he is a PhD student in Geomatics at the GEOlab of the Politecnico di Milano and his research focuses on GIS science and open source technologies applied to smart land management and disaster risk reduction. He has been Charter Member of OSGeo since 2017 and Vice-President of 
+Eng. Daniele Oxoli obtained the BSc degree in Civil and Environmental Engineering at Politecnico di Milano (Italy) in 2013. In 2015, he obtained a full-marks MSc degree in Environmental and Geomatic Engineering at Politecnico di Milano with a thesis on the combined use of GIS technologies together with hydrological and hydraulic modelling to investigate urbanization effects on surface runoff for Como City (Italy). Since November 2015, he is a PhD student in Geomatics at the GEOlab of the Politecnico di Milano and his research focuses on GIS science and open source technologies applied to smart land management and disaster risk reduction. He has been Charter Member of <a href:"http://www.osgeo.org">OSGeo</a> since 2017 and Vice-President of 
 <a href="https://polimappers.github.io">PoliMappers</a> (the Politecnico di Milano chapter of YouthMappers association).
 </p>
 
